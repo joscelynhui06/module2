@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="以 1992 年 T03 田野筆記探索東涌七條村落。"><title>詞語網絡｜東涌田野檔案</title><link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./assets/site.css"><link rel="stylesheet" href="./assets/preview.css"><script src="./assets/villages.js" defer></script><script src="./assets/records.js" defer></script><script src="./assets/networks.js" defer></script></head><body>
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="masthead"><div class="wrap masthead-inner"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>東涌田野檔案</span></a><nav aria-label="主導覽"><a href="./">首頁</a><a href="./map.html">村落地圖</a><a href="./notes.html">田野筆記</a><a href="./networks.html" aria-current="page">詞語網絡</a><a class="archive-link" href="https://joscelynhui06.github.io/B19-photo-archive/">B19 照片檔案</a></nav></div></header>
+<main id="main"><section class="wrap page-head network-intro"><p class="kicker">WORD NETWORKS</p><h1>詞語網絡</h1><p>選一條村，從相連詞語找出值得回讀的筆記。</p></section>
+<section class="wrap network-section">
+<div class="network-toolbar"><div><label for="network-village">村落</label><select id="network-village"></select></div><button id="reset-graph" type="button" class="secondary">重設節點位置</button></div>
+<div class="network-layout">
+  <div class="graph-shell"><div class="graph-header"><p id="graph-count"></p><span>拖動詞語，相連節點會跟隨</span></div><div id="graph" class="graph" role="group" aria-label="可拖動的共現網絡"><canvas id="edges" aria-hidden="true"></canvas><div id="graph-nodes"></div></div>
+  <p class="graph-legend">顏色表示詞群 · 線條越粗，兩詞同現的段落越多</p></div>
+  <aside id="network-detail" class="network-detail" aria-live="polite"></aside>
+</div>
+<p class="data-footnote">共現網絡沿用已完成的村落網絡資料。連線按同段共現計數。用鍵盤操作時，可聚焦節點，再按方向鍵移動。</p>
+</section></main><footer class="site-footer"><div class="wrap"><span>東涌村落田野筆記</span><span>ANTH3323B · Module 2</span></div></footer></body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="以 1992 年 T03 田野筆記探索東涌七條村落。"><title>田野筆記｜東涌田野檔案</title><link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./assets/site.css"><link rel="stylesheet" href="./assets/preview.css"><script src="./assets/villages.js" defer></script><script src="./assets/records.js" defer></script><script src="./assets/people-data.js" defer></script><script src="./assets/notes.js" defer></script></head><body>
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="masthead"><div class="wrap masthead-inner"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>東涌田野檔案</span></a><nav aria-label="主導覽"><a href="./">首頁</a><a href="./map.html">村落地圖</a><a href="./notes.html" aria-current="page">田野筆記</a><a href="./networks.html">詞語網絡</a><a class="archive-link" href="https://joscelynhui06.github.io/B19-photo-archive/">B19 照片檔案</a></nav></div></header>
+<main id="main"><section class="wrap page-head"><p class="kicker">FIELD NOTES</p><h1>田野筆記</h1><p>按主題、村落或詞語查找節錄。每段附上原稿編號與頁碼。</p><a class="quiet-link" href="./people.html">按人物搜尋</a></section>
+<section class="wrap notes-layout">
+<aside class="filter-panel" aria-label="篩選田野筆記">
+  <div class="filter-top"><h2>篩選記錄</h2><button type="button" class="text-button" id="clear">清除全部</button></div>
+  <label class="filter-label" for="query">搜尋關鍵詞</label>
+  <form id="keyword-form" role="search"><input id="query" type="search" placeholder="例如：木箱 工程" autocomplete="off"><button type="submit">搜尋</button></form>
+  <div id="quick-words" class="quick-words" aria-label="常用關鍵詞"></div>
+  <details class="filter-section" open><summary>村落</summary><div id="villages-filter" class="filter-choices"></div></details>
+  <div class="filter-section theme-filters"><h3>主題與細分類</h3><div id="themes-filter"></div></div>
+  <details class="filter-section" id="more-filters"><summary>更多篩選</summary><div class="extra-filters"><h3>記錄類型</h3><div id="types-filter" class="filter-choices"></div><h3>來源文件</h3><div id="sources-filter" class="filter-choices"></div></div></details>
+</aside>
+<div class="notes-main">
+  <div class="results-head"><h2 id="result-count" aria-live="polite">搜尋結果</h2><a href="./map.html#explore" id="show-map">在地圖查看</a></div>
+  <div id="applied" class="applied" aria-label="已選篩選"></div>
+  <div id="results" class="note-results"></div>
+  <button id="show-more" class="secondary" type="button" hidden>顯示更多</button>
+  <p class="data-footnote">主題按節錄文字初步編目，同一段可屬多個主題。部分節錄經截短或隱去辨認資料。村落資料量及記述方式各有不同。</p>
+</div>
+</section></main><footer class="site-footer"><div class="wrap"><span>東涌村落田野筆記</span><span>ANTH3323B · Module 2</span></div></footer></body></html>

@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="以 1992 年 T03 田野筆記探索東涌七條村落。"><title>村落地圖｜東涌田野檔案</title><link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./assets/site.css"><link rel="stylesheet" href="./assets/preview.css"><script src="./assets/villages.js" defer></script><script src="./assets/records.js" defer></script><script src="./assets/map.js" defer></script></head><body>
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="masthead"><div class="wrap masthead-inner"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>東涌田野檔案</span></a><nav aria-label="主導覽"><a href="./">首頁</a><a href="./map.html" aria-current="page">村落地圖</a><a href="./notes.html">田野筆記</a><a href="./networks.html">詞語網絡</a><a class="archive-link" href="https://joscelynhui06.github.io/B19-photo-archive/">B19 照片檔案</a></nav></div></header>
+<main id="main"><section class="wrap page-head map-page-head"><p class="kicker">VILLAGE MAP</p><h1>村落地圖</h1><p>點選村落或篩選主題，查看各村的田野記錄。</p></section><section id="explore" class="explore wrap" aria-label="七條村落及主題篩選">
+      
+      <div class="map-filterbar"><label for="map-theme">以主題看地圖</label><select id="map-theme"><option value="">所有主題</option></select><p id="map-match" aria-live="polite"></p></div>
+      <div id="village-list" class="village-list" role="group" aria-label="按村落選擇"></div>
+      <div class="explorer">
+        <div class="map-column">
+          <div class="map-shell">
+            <div id="map-view" class="map-view" aria-label="東涌七個村落參考位置">
+              <div id="map-world" class="map-world">
+                <img src="./assets/map.webp" alt="東涌谷現代地圖，顯示道路、水道、綠地及建築輪廓" width="1560" height="1000" draggable="false">
+                <div id="map-markers"></div>
+              </div>
+              <div class="map-badge">東涌谷</div>
+              <span class="compass" aria-label="北方朝上">N<span></span></span>
+              <div class="map-controls" aria-label="地圖控制">
+                <button type="button" id="zoom-in" aria-label="放大地圖">+</button>
+                <button type="button" id="zoom-out" aria-label="縮小地圖">−</button>
+                <button type="button" id="zoom-reset" aria-label="重設地圖">重設</button>
+              </div>
+            </div>
+            <div class="map-footer">
+              <div class="legend"><span><i class="dot"></i>分村正文</span><span><i class="diamond"></i>短篇跨村記述或轉述</span></div>
+              <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+            </div>
+          </div>
+        </div>
+        <article class="village-card" id="village-detail" aria-label="所選村落資料"></article>
+      </div>
+      <noscript><p>請啟用 JavaScript 以選擇村落和查看詞語網絡。</p></noscript>
+    </section></main><footer class="site-footer"><div class="wrap"><span>東涌村落田野筆記</span><span>ANTH3323B · Module 2</span></div></footer></body></html>

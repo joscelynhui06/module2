@@ -1,0 +1,257 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "分家",
+        "weights": {
+          "詞頻": 22
+        },
+        "x": -0.559952,
+        "y": 0.314835,
+        "cluster": 3
+      },
+      {
+        "id": 2,
+        "label": "村長",
+        "weights": {
+          "詞頻": 20
+        },
+        "x": 0.449508,
+        "y": -0.004702,
+        "cluster": 2
+      },
+      {
+        "id": 3,
+        "label": "兒子",
+        "weights": {
+          "詞頻": 19
+        },
+        "x": -0.168494,
+        "y": -0.243236,
+        "cluster": 4
+      },
+      {
+        "id": 4,
+        "label": "祭祖",
+        "weights": {
+          "詞頻": 12
+        },
+        "x": 1.000046,
+        "y": 0.060271,
+        "cluster": 2
+      },
+      {
+        "id": 5,
+        "label": "祠堂",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": 0.173583,
+        "y": -0.247779,
+        "cluster": 4
+      },
+      {
+        "id": 6,
+        "label": "財產",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": -0.719547,
+        "y": -0.179863,
+        "cluster": 1
+      },
+      {
+        "id": 7,
+        "label": "兄弟",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": -0.442562,
+        "y": -0.051677,
+        "cluster": 1
+      },
+      {
+        "id": 8,
+        "label": "房屋",
+        "weights": {
+          "詞頻": 7
+        },
+        "x": -0.875456,
+        "y": 0.031539,
+        "cluster": 1
+      },
+      {
+        "id": 9,
+        "label": "過繼",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": -0.509383,
+        "y": -0.396342,
+        "cluster": 1
+      },
+      {
+        "id": 10,
+        "label": "清明",
+        "weights": {
+          "詞頻": 3
+        },
+        "x": 1.153224,
+        "y": 0.163349,
+        "cluster": 2
+      },
+      {
+        "id": 11,
+        "label": "重陽",
+        "weights": {
+          "詞頻": 3
+        },
+        "x": 1.171264,
+        "y": -0.01228,
+        "cluster": 2
+      },
+      {
+        "id": 12,
+        "label": "家產",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": -0.672231,
+        "y": 0.565886,
+        "cluster": 3
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 4
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 4
+      },
+      {
+        "source_id": 6,
+        "target_id": 7,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 2,
+        "strength": 3
+      },
+      {
+        "source_id": 6,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 3
+      },
+      {
+        "source_id": 4,
+        "target_id": 10,
+        "strength": 3
+      },
+      {
+        "source_id": 10,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 4,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 3,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 3,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 3,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 5,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 10,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 5,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 9,
+        "strength": 2
+      }
+    ]
+  },
+  "info": {
+    "title": "莫家村 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 2 段。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "神位",
+        "weights": {
+          "詞頻": 33
+        },
+        "x": -0.628424,
+        "y": -0.13423,
+        "cluster": 2
+      },
+      {
+        "id": 2,
+        "label": "兒子",
+        "weights": {
+          "詞頻": 19
+        },
+        "x": 0.822625,
+        "y": -0.16146,
+        "cluster": 1
+      },
+      {
+        "id": 3,
+        "label": "祖先",
+        "weights": {
+          "詞頻": 11
+        },
+        "x": -0.635925,
+        "y": -0.289166,
+        "cluster": 3
+      },
+      {
+        "id": 4,
+        "label": "分家",
+        "weights": {
+          "詞頻": 10
+        },
+        "x": 0.794039,
+        "y": -0.308322,
+        "cluster": 1
+      },
+      {
+        "id": 5,
+        "label": "侯王廟",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": 0.190226,
+        "y": 1.064436,
+        "cluster": 4
+      },
+      {
+        "id": 6,
+        "label": "兄弟",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": 0.7862,
+        "y": -0.376518,
+        "cluster": 1
+      },
+      {
+        "id": 7,
+        "label": "過繼",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": 0.836824,
+        "y": -0.106606,
+        "cluster": 1
+      },
+      {
+        "id": 8,
+        "label": "上香",
+        "weights": {
+          "詞頻": 7
+        },
+        "x": -0.665606,
+        "y": 0.021089,
+        "cluster": 5
+      },
+      {
+        "id": 9,
+        "label": "侯王",
+        "weights": {
+          "詞頻": 7
+        },
+        "x": 0.166209,
+        "y": 1.06179,
+        "cluster": 4
+      },
+      {
+        "id": 10,
+        "label": "田地",
+        "weights": {
+          "詞頻": 5
+        },
+        "x": 0.791913,
+        "y": -0.240589,
+        "cluster": 1
+      },
+      {
+        "id": 11,
+        "label": "圍門公",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": -0.62336,
+        "y": 0.05102,
+        "cluster": 5
+      },
+      {
+        "id": 12,
+        "label": "地主",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": -0.576305,
+        "y": -0.313432,
+        "cluster": 3
+      },
+      {
+        "id": 13,
+        "label": "木箱",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": -0.517012,
+        "y": -0.121692,
+        "cluster": 2
+      },
+      {
+        "id": 14,
+        "label": "水管",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": -0.741405,
+        "y": -0.14632,
+        "cluster": 2
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 3,
+        "strength": 5
+      },
+      {
+        "source_id": 4,
+        "target_id": 10,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 3,
+        "target_id": 12,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 12,
+        "strength": 3
+      },
+      {
+        "source_id": 8,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 5,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 10,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 14,
+        "strength": 2
+      }
+    ]
+  },
+  "info": {
+    "title": "黃家圍 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 2 段。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}

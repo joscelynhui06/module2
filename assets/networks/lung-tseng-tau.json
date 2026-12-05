@@ -1,0 +1,267 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "龍井頭",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": -0.299525,
+        "y": 0.090973,
+        "cluster": 3
+      },
+      {
+        "id": 2,
+        "label": "大王爺",
+        "weights": {
+          "詞頻": 5
+        },
+        "x": -0.483213,
+        "y": 0.28714,
+        "cluster": 3
+      },
+      {
+        "id": 3,
+        "label": "神位",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": 0.187569,
+        "y": 0.018032,
+        "cluster": 2
+      },
+      {
+        "id": 4,
+        "label": "伯公",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": -0.798946,
+        "y": -0.276934,
+        "cluster": 1
+      },
+      {
+        "id": 5,
+        "label": "居民",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": -0.586093,
+        "y": -0.103023,
+        "cluster": 1
+      },
+      {
+        "id": 6,
+        "label": "龍井頭村",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": 1.15874,
+        "y": -0.062628,
+        "cluster": 2
+      },
+      {
+        "id": 7,
+        "label": "保祐",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.106473,
+        "y": 0.483825,
+        "cluster": 3
+      },
+      {
+        "id": 8,
+        "label": "大澳鄉事委員會",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": 1.319314,
+        "y": -0.075392,
+        "cluster": 2
+      },
+      {
+        "id": 9,
+        "label": "拜祭",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.827469,
+        "y": 0.032694,
+        "cluster": 1
+      },
+      {
+        "id": 10,
+        "label": "香燭",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": 0.932219,
+        "y": -0.044969,
+        "cluster": 2
+      },
+      {
+        "id": 11,
+        "label": "黃家圍",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.496123,
+        "y": -0.349719,
+        "cluster": 1
+      }
+    ],
+    "links": [
+      {
+        "source_id": 2,
+        "target_id": 3,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 2,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 3,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 10,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 10,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 1
+      }
+    ]
+  },
+  "info": {
+    "title": "龍井頭 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 1 段。短篇跨村記述。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}

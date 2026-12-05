@@ -1,0 +1,192 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "姓",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": 0.21159,
+        "y": -0.708742,
+        "cluster": 1
+      },
+      {
+        "id": 2,
+        "label": "女方",
+        "weights": {
+          "詞頻": 2
+        },
+        "x": 0.719814,
+        "y": -0.170617,
+        "cluster": 1
+      },
+      {
+        "id": 3,
+        "label": "丈夫",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.508259,
+        "y": -0.53748,
+        "cluster": 1
+      },
+      {
+        "id": 4,
+        "label": "兒子",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.719764,
+        "y": 0.171515,
+        "cluster": 1
+      },
+      {
+        "id": 5,
+        "label": "家產",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.000026,
+        "y": -0.000044,
+        "cluster": 1
+      },
+      {
+        "id": 6,
+        "label": "母親",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": -0.21169,
+        "y": 0.708333,
+        "cluster": 1
+      },
+      {
+        "id": 7,
+        "label": "父親",
+        "weights": {
+          "詞頻": 1
+        },
+        "x": 0.508335,
+        "y": 0.537035,
+        "cluster": 1
+      }
+    ],
+    "links": [
+      {
+        "source_id": 3,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 7,
+        "strength": 1
+      }
+    ]
+  },
+  "info": {
+    "title": "牛凹村 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 1 段。單一轉述個案。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}

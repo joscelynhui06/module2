@@ -1,0 +1,392 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "神位",
+        "weights": {
+          "詞頻": 21
+        },
+        "x": -0.216326,
+        "y": 0.015139,
+        "cluster": 3
+      },
+      {
+        "id": 2,
+        "label": "大王爺",
+        "weights": {
+          "詞頻": 18
+        },
+        "x": -0.520438,
+        "y": 0.057552,
+        "cluster": 1
+      },
+      {
+        "id": 3,
+        "label": "兒子",
+        "weights": {
+          "詞頻": 17
+        },
+        "x": -0.244806,
+        "y": -0.555987,
+        "cluster": 3
+      },
+      {
+        "id": 4,
+        "label": "侯王廟",
+        "weights": {
+          "詞頻": 13
+        },
+        "x": -0.415012,
+        "y": -0.132401,
+        "cluster": 1
+      },
+      {
+        "id": 5,
+        "label": "祖先",
+        "weights": {
+          "詞頻": 13
+        },
+        "x": -0.286526,
+        "y": -0.395763,
+        "cluster": 3
+      },
+      {
+        "id": 6,
+        "label": "村口",
+        "weights": {
+          "詞頻": 10
+        },
+        "x": -0.429658,
+        "y": 0.236877,
+        "cluster": 2
+      },
+      {
+        "id": 7,
+        "label": "拜祭",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": -0.566398,
+        "y": -0.257224,
+        "cluster": 1
+      },
+      {
+        "id": 8,
+        "label": "木箱",
+        "weights": {
+          "詞頻": 9
+        },
+        "x": -0.330585,
+        "y": 0.493855,
+        "cluster": 2
+      },
+      {
+        "id": 9,
+        "label": "侯王",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": -0.147984,
+        "y": 0.388074,
+        "cluster": 2
+      },
+      {
+        "id": 10,
+        "label": "工程",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": -0.212282,
+        "y": 0.489954,
+        "cluster": 2
+      },
+      {
+        "id": 11,
+        "label": "平安",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": -0.322507,
+        "y": 0.328973,
+        "cluster": 2
+      },
+      {
+        "id": 12,
+        "label": "上香",
+        "weights": {
+          "詞頻": 7
+        },
+        "x": -0.090802,
+        "y": -0.243995,
+        "cluster": 3
+      },
+      {
+        "id": 13,
+        "label": "祖屋",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": 2.39586,
+        "y": -0.006567,
+        "cluster": 4
+      },
+      {
+        "id": 14,
+        "label": "香燭",
+        "weights": {
+          "詞頻": 5
+        },
+        "x": -0.566476,
+        "y": -0.120516,
+        "cluster": 1
+      },
+      {
+        "id": 15,
+        "label": "天神",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": -0.438061,
+        "y": -0.266323,
+        "cluster": 1
+      },
+      {
+        "id": 16,
+        "label": "重建",
+        "weights": {
+          "詞頻": 3
+        },
+        "x": 2.392,
+        "y": -0.031649,
+        "cluster": 4
+      }
+    ],
+    "links": [
+      {
+        "source_id": 4,
+        "target_id": 5,
+        "strength": 4
+      },
+      {
+        "source_id": 4,
+        "target_id": 14,
+        "strength": 4
+      },
+      {
+        "source_id": 2,
+        "target_id": 6,
+        "strength": 4
+      },
+      {
+        "source_id": 10,
+        "target_id": 11,
+        "strength": 4
+      },
+      {
+        "source_id": 8,
+        "target_id": 10,
+        "strength": 4
+      },
+      {
+        "source_id": 5,
+        "target_id": 7,
+        "strength": 4
+      },
+      {
+        "source_id": 6,
+        "target_id": 8,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 5,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 12,
+        "strength": 3
+      },
+      {
+        "source_id": 9,
+        "target_id": 10,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 3
+      },
+      {
+        "source_id": 4,
+        "target_id": 7,
+        "strength": 3
+      },
+      {
+        "source_id": 2,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 2,
+        "strength": 3
+      },
+      {
+        "source_id": 5,
+        "target_id": 15,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 15,
+        "strength": 3
+      },
+      {
+        "source_id": 6,
+        "target_id": 10,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 10,
+        "strength": 3
+      },
+      {
+        "source_id": 8,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 6,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 3
+      },
+      {
+        "source_id": 5,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 9,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 8,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 4,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 5,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 14,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 14,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 14,
+        "strength": 2
+      },
+      {
+        "source_id": 5,
+        "target_id": 14,
+        "strength": 2
+      },
+      {
+        "source_id": 13,
+        "target_id": 16,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 14,
+        "strength": 2
+      }
+    ]
+  },
+  "info": {
+    "title": "下嶺皮村 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 2 段。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}

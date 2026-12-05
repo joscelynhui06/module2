@@ -1,0 +1,317 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "神位",
+        "weights": {
+          "詞頻": 41
+        },
+        "x": -0.395256,
+        "y": -0.114545,
+        "cluster": 2
+      },
+      {
+        "id": 2,
+        "label": "兒子",
+        "weights": {
+          "詞頻": 39
+        },
+        "x": 0.986185,
+        "y": 0.083612,
+        "cluster": 1
+      },
+      {
+        "id": 3,
+        "label": "祖先",
+        "weights": {
+          "詞頻": 19
+        },
+        "x": -0.008367,
+        "y": 0.089517,
+        "cluster": 3
+      },
+      {
+        "id": 4,
+        "label": "過繼",
+        "weights": {
+          "詞頻": 19
+        },
+        "x": 1.156103,
+        "y": 0.182604,
+        "cluster": 1
+      },
+      {
+        "id": 5,
+        "label": "侯王廟",
+        "weights": {
+          "詞頻": 13
+        },
+        "x": -1.079881,
+        "y": 0.247991,
+        "cluster": 5
+      },
+      {
+        "id": 6,
+        "label": "侯王",
+        "weights": {
+          "詞頻": 11
+        },
+        "x": -0.889507,
+        "y": 0.170806,
+        "cluster": 5
+      },
+      {
+        "id": 7,
+        "label": "分家",
+        "weights": {
+          "詞頻": 10
+        },
+        "x": 0.832245,
+        "y": -0.072798,
+        "cluster": 1
+      },
+      {
+        "id": 8,
+        "label": "群英堂",
+        "weights": {
+          "詞頻": 10
+        },
+        "x": 0.32197,
+        "y": -0.094251,
+        "cluster": 4
+      },
+      {
+        "id": 9,
+        "label": "地主",
+        "weights": {
+          "詞頻": 8
+        },
+        "x": -0.495867,
+        "y": 0.167635,
+        "cluster": 3
+      },
+      {
+        "id": 10,
+        "label": "大王爺",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": -0.820186,
+        "y": -0.413546,
+        "cluster": 2
+      },
+      {
+        "id": 11,
+        "label": "村口",
+        "weights": {
+          "詞頻": 6
+        },
+        "x": -0.862816,
+        "y": -0.281056,
+        "cluster": 2
+      },
+      {
+        "id": 12,
+        "label": "上香",
+        "weights": {
+          "詞頻": 5
+        },
+        "x": -0.571543,
+        "y": 0.316575,
+        "cluster": 3
+      },
+      {
+        "id": 13,
+        "label": "村長",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": 0.638995,
+        "y": -0.044653,
+        "cluster": 4
+      },
+      {
+        "id": 14,
+        "label": "田地",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": 1.062395,
+        "y": -0.092495,
+        "cluster": 1
+      },
+      {
+        "id": 15,
+        "label": "祠堂",
+        "weights": {
+          "詞頻": 4
+        },
+        "x": 0.12553,
+        "y": -0.145396,
+        "cluster": 4
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 3,
+        "strength": 8
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 5
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 4
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 4
+      },
+      {
+        "source_id": 3,
+        "target_id": 9,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 12,
+        "strength": 3
+      },
+      {
+        "source_id": 5,
+        "target_id": 6,
+        "strength": 3
+      },
+      {
+        "source_id": 6,
+        "target_id": 9,
+        "strength": 3
+      },
+      {
+        "source_id": 2,
+        "target_id": 14,
+        "strength": 3
+      },
+      {
+        "source_id": 2,
+        "target_id": 3,
+        "strength": 3
+      },
+      {
+        "source_id": 7,
+        "target_id": 14,
+        "strength": 3
+      },
+      {
+        "source_id": 10,
+        "target_id": 11,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 10,
+        "strength": 3
+      },
+      {
+        "source_id": 6,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 9,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 2
+      },
+      {
+        "source_id": 8,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 8,
+        "target_id": 15,
+        "strength": 2
+      }
+    ]
+  },
+  "info": {
+    "title": "上嶺皮村 · 詞語共現",
+    "description": "1992 年 T03 分村筆記。相同兩詞在同一段出現則計一次，連線門檻為 2 段。"
+  },
+  "config": {
+    "parameters": {
+      "curved_links": false
+    }
+  }
+}
